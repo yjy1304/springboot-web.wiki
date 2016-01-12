@@ -1,1 +1,5 @@
 要想客户端能正常请求到服务端的静态资源文件(js、css、png等)必须将这些静态资源文件放到static文件夹中(通常分为js,css等文件夹)
+
+
+CustomMultipartResolver.parseRequest时就会往session中加入FileUploadStatus对象
+UploadProgressListener在置属性session时就会将FileUploadStatus对象放入session的属性中
