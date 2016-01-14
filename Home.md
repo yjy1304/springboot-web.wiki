@@ -7,3 +7,5 @@ window.clearTimeout(interval);
 
 CustomMultipartResolver.parseRequest时就会往session中加入FileUploadStatus对象
 UploadProgressListener在置属性session时就会将FileUploadStatus对象放入session的属性中
+
+ProegressController的initProgressInfo方法是用来获得当前进度信息的，使用了@ResponseBody注解将在http报文体中返回一个json字符串（无需返回某个view）。
